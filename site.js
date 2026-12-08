@@ -1,3 +1,5 @@
+/* Google 애널리틱스(GA4) 방문 통계 */
+(function(){var id="G-FGQ0M58BQ6";var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+id;document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag("js",new Date());gtag("config",id);})();
 /* 공통: 머리 메뉴 배경, 스크롤 등장, 지금 보고 있는 메뉴 표시 */
 (function () {
   var hd = document.getElementById("hd");
